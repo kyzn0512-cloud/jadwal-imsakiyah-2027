@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: #f3f7f3;
+color: #263b31;
+}
+
+/* HEADER */
+header {
+background: linear-gradient(135deg, #064e3b, #08745a);
+color: white;
+padding: 40px 20px;
+text-align: center;
+}
+
+header h1 {
+font-size: 30px;
+margin-bottom: 10px;
+}
+
+header p {
+color: #e4d49b;
+font-size: 14px;
+}
+
+.subjudul {
+margin-top: 12px;
+}
+
+/* CONTAINER */
+.container {
+max-width: 1000px;
+margin: 30px auto;
+padding: 0 20px;
+}
+
+/* CLOCK */
+.clock {
+background: white;
+padding: 25px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.clock h2 {
+color: #08745a;
+font-size: 35px;
+margin: 10px 0;
+}
+
+/* LOCATION */
+.location {
+margin: 20px 0;
+padding: 18px;
+background: #e2eee6;
+border-left: 5px solid #08745a;
+border-radius: 8px;
+}
+
+.location p {
+margin-top: 5px;
+}
+
+/* JADWAL */
+.jadwal-section h2 {
+margin-bottom: 8px;
+}
+
+.deskripsi {
+color: #777;
+font-size: 14px;
+}
+
+/* SEARCH */
+#cari {
+width: 100%;
+padding: 13px;
+margin: 20px 0;
+border: 1px solid #ddd;
+border-radius: 8px;
+font-size: 15px;
+outline: none;
+}
+
+#cari:focus {
+border-color: #08745a;
+}
+
+/* TABLE */
+.table-box {
+overflow-x: auto;
+background: white;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+min-width: 650px;
+}
+
+th {
+background: #08634d;
+color: white;
+padding: 15px 10px;
+}
+
+td {
+padding: 13px 10px;
+text-align: center;
+border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+background: #f5f9f6;
+}
+
+tr:hover {
+background: #e5f2e9;
+}
+
+/* CATATAN */
+.catatan {
+color: #888;
+font-size: 12px;
+margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+margin-top: 40px;
+background: #064e3b;
+color: white;
+padding: 30px 20px;
+text-align: center;
+font-size: 13px;
+}
+
+footer h3 {
+color: #d5b65c;
+margin-bottom: 12px;
+}
+
+.copyright {
+margin-top: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+header h1 {
+    font-size: 23px;
+}
+
+.clock h2 {
+    font-size: 30px;
+}
+
+.container {
+    padding: 0 15px;
+}
+
+}
+
+.name {
+    color: #d5b65c;font-weight: bold;font-size: 12px;margin-top: 5px;letter-spacing: 1px;
+
+}
